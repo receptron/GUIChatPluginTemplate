@@ -1898,10 +1898,10 @@ graceful-fs@^4.1.6, graceful-fs@^4.2.0, graceful-fs@^4.2.4:
   resolved "https://registry.yarnpkg.com/graceful-fs/-/graceful-fs-4.2.12.tgz#7f6162dee07bc600281cea1b038e5f7cf215a6c2"
   integrity sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==
 
-gui-chat-protocol@^2.3.1:
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/gui-chat-protocol/-/gui-chat-protocol-2.3.1.tgz#dd587382990869f872b0179851f069db8f3877da"
-  integrity sha512-EPM/7J0cbkVaEmTvG2v15YTq5/pDLLCNviMSCNDTH9W03Xs1iW9xgUUWsyXPUpaOuUUmtabqCKhMi5ahCaA86w==
+gui-chat-protocol@^2.4.0:
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/gui-chat-protocol/-/gui-chat-protocol-2.4.0.tgz#9ddf46fa768176d7cce6e2a201f8d5801e23f968"
+  integrity sha512-rIXZ2KJbWbpYB9DKtR/L5CpW63KOlHAPQs0uUaI9zu4NbksxqLIlbGq0izz4VQwF/d4xQUC+i3B9bJvGl23H8w==
 
 has-flag@^4.0.0:
   version "4.0.0"
